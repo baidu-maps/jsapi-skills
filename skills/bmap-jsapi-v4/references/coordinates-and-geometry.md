@@ -47,7 +47,7 @@ map.destroy();
 | `BMap.Size` | `width`, `height`, `equals` | 尺寸与偏移 |
 | `BMap.Bounds` | `isEmpty`, `containsPoint`, `containsBounds`, `intersects`, `extend`, `getCenter` | 地理矩形计算 |
 
-`equals` 在三个值对象上的判等口径不同，跨类型迁移判等逻辑时要留意：`Point.equals` 是**带容差**的，经纬度之差都小于 `1e-8` 就算相等，所以坐标换算、序列化往返产生的浮点末位误差不会让它返回 `false`；`Pixel.equals` 与 `Size.equals` 用的是严格 `===`，`100` 与 `100.0000001` 判为不等。三者传入 `null`/`undefined` 都返回 `false`，不会抛错。
+`equals` 在三个值对象上的判等口径不同：`Point.equals` 是**带容差**的，经纬度之差都小于 `1e-8` 就算相等，所以坐标换算、序列化往返产生的浮点末位误差不会让它返回 `false`；`Pixel.equals` 与 `Size.equals` 用的是严格 `===`，`100` 与 `100.0000001` 判为不等。三者传入 `null`/`undefined` 都返回 `false`，不会抛错。
 
 构造函数只做类型归一，不做取值范围校验。`new BMap.Point(lng, lat)` 接受数字或数字字符串，无法解析时把该分量落成 `0`；它不会检查 `lng` 是否在 ±180、`lat` 是否在 ±90 之内，也不会告警，所以经纬度写反时得到的是一个「合法但位置错误」的点，只能靠业务自己校验。`new BMap.Size(w, h)` 对非数字入参走 `parseFloat`，解析失败会留下 `NaN`（没有落 0 兜底），用它做图标锚点会让覆盖物直接不可见。
 

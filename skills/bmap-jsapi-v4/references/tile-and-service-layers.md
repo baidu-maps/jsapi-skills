@@ -73,7 +73,7 @@ const wmtsLayer = new BMap.WMTSLayer({
   minZoom: 3,
   maxZoom: 18,
 });
-// 4.0 分支默认开启自动刷新（60s）；示例用无参构造沿用默认值。
+// 4.0 分支默认开启自动刷新（60s）；示例用无参构造使用默认值。
 const trafficLayer = new BMap.TrafficLayer();
 
 map.addLayer(ownTileLayer);

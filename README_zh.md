@@ -10,7 +10,7 @@
 | Skill | 说明 |
 |-------|------|
 | **bmap-jsapi-gl** | 百度地图 JSAPI WebGL 版 (BMapGL/BMap)：地图初始化、覆盖物（标注/折线/多边形）、事件、图层、路线规划、地理编码等。适用于 2D、2.5D 地图页面开发。 |
-| **bmap-jsapi-v4** | 百度地图 JavaScript API 4.0 (BMap)：涵盖地图初始化、覆盖物、图层、检索与路线服务、定位、全景、视图动画、TypeScript 集成和生命周期管理。 |
+| **bmap-jsapi-v4** | 百度地图 JavaScript API 4.0 (BMap)：涵盖地图初始化、覆盖物、图层、检索与路线服务、定位、全景、视图动画、TypeScript 集成和生命周期管理。内置 BMapVisual 工具包，提供热力图、轨迹回放和地图大屏示例，并支持按需求配置个性化底图。 |
 | **bmap-jsapi-three** | 百度地图 JSAPI Three 版 (MapVThree)：基于three.js的Web二三维一体化地图可视化库，支持多源底图加载、三维模型加载、地理数据可视化、自然环境渲染、量测编辑等功能。适用于构建专业的二三维一体化地图、WebGIS、数字孪生等应用。 |
 | **jsapi-ui-kit** | 轻量级百度地图 UI 组件库 (@baidumap/jsapi-ui-kit)：提供 PlaceSearch（关键字/周边/范围检索）和 PlaceDetail（POI 详情展示）组件，快速集成标准化的地图 UI。 |
 
@@ -47,7 +47,7 @@ unzip jsapi-skills.zip
 
 **第二步：注册 Skill**
 
-将 `skills/` 目录下的 `bmap-jsapi-gl`、`bmap-jsapi-three`、`jsapi-ui-kit` 链接或复制到当前环境对应的 skills 目录。
+将 `skills/` 目录下的 `bmap-jsapi-gl`、`bmap-jsapi-v4`、`bmap-jsapi-three`、`jsapi-ui-kit` 链接或复制到当前环境对应的 skills 目录。
 
 **Claude Desktop（本地）**
 
@@ -87,6 +87,7 @@ unzip jsapi-skills.zip
 │   │   └── references/         # API 参考文档
 │   ├── bmap-jsapi-v4/          # 百度地图 JavaScript API 4.0 Skill
 │   │   ├── SKILL.md            # Skill 入口与索引
+│   │   ├── assets/             # 可视化工具包和 HTML 模板
 │   │   └── references/         # API 参考文档
 │   ├── bmap-jsapi-three/       # 百度地图 JSAPI Three Skill
 │   │   ├── SKILL.md            # Skill 入口与索引

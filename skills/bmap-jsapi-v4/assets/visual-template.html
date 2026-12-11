@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{标题}}</title>
+    <!-- 百度地图 JSAPI 4.0：把 YOUR_BAIDU_MAP_AK 换成在 lbs.baidu.com 申请的浏览器端 AK -->
+    <script src="https://api.map.baidu.com/api?v=4.0&ak=YOUR_BAIDU_MAP_AK"></script>
+    <!-- 可视化工具包：默认 CDN；离线使用时换成同目录的 ./bmap-visual.js -->
+    <script src="https://jsapi-demo.bj.bcebos.com/bmap-visual/2.0.0/bmap-visual.min.js"></script>
+    <style>
+        html, body, #map { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    </style>
+</head>
+<body>
+<div id="map"></div>
+<script>
+    var K = BMapVisual;
+    var C = K.CITIES;
+
+    // 1. 建地图：中心、缩放、俯仰、主色 accent、底图样式 style（个性化地图的样式 ID 或配置 JSON）
+    var map = K.createMap('map', {
+        center: C.北京, zoom: 12, tilt: 55, accent: '#00e5ff',
+        style: {
+            mode: 'simple', template: 'dark',
+            background: {land: '#0B1B2B', water: '#061320', green: '#0E2334', landuse: '#0E2132'},
+            road: {color: '#15304A'}, building: {color: '#12293D'},
+            label: {textColor: '#6F9BC4'}, poi: {visible: false}, transit: {visible: false},
+            sky: {color: '#061320'}
+        }
+    });
+
+    // 2. 准备数据：坐标数组或对象都行，对象字段会出现在弹窗里（没有真实数据就用 randomPoints 造）
+    var sites = K.randomPoints(C.北京, 2000, 0.25).map(function (p, i) {
+        return {lnglat: p, name: '站点' + i, 负载: Math.round(p[2] * 100)};
+    });
+
+    // 3. 叠加图层（每行一个），popup:true 点击出信息卡
+    K.glowPoints(map, sites, {size: 8, popup: true});
+    K.beams(map, sites.slice(0, 30), {popup: true});
+    K.ripple(map, sites.slice(30, 36), {color: '#ff5a1f'});
+
+    // 4. 标题和卡片
+    K.panel({
+        title: '{{标题}}', subtitle: '模拟数据',
+        left: [{label: '站点数', value: sites.length, unit: '个'}],
+        right: [{type: 'rank', label: '负载排行', items: sites.slice(0, 20).map(function (d) {
+            return {name: d.name, value: d.负载};
+        })}]
+    });
+</script>
+</body>
+</html>

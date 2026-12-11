@@ -190,7 +190,7 @@ function removeDirectionalLine() {
 
 `strokeTexture` 必须在构造时传入：纹理在覆盖物挂载时生成，没有 `setStrokeTexture`。挂载后 `setStrokeColor`、`setStrokeOpacity`、`setStrokeStyle` 会重新生成纹理，但 `setStrokeWeight` 不走这条路径，改完线宽纹理步长不会跟着更新；需要变更线宽时重建 Polyline。渲染退化到 canvas 或 dom 时纹理不生效。实践建议（非 API 约束）：不要把方向提示做成唯一的信息载体。
 
-`BMap.IconSequence` 只用于承接已有 3.0 折线箭头代码，帮助存量项目平滑升级；4.0 新代码不展开也不推荐该写法，统一使用 `strokeTexture`。
+`BMap.IconSequence` 只用于折线箭头，统一使用 `strokeTexture`。
 
 ### 编辑
 

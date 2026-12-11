@@ -17,7 +17,7 @@
 - 交互与范围：优先在构造参数或 `setOptions` 中配置交互，用 `setMinZoom` / `setMaxZoom` 约束级别，用 `restrictBounds` 限制可视范围。
 - 底图类型：用 `setMapType(BMAP_NORMAL_MAP)` 等公开常量切换。
 - 3D 视角：`setHeading` 控制朝向，`setTilt` 控制倾角。
-- 个性化底图：`setMapStyle({ styleId })` 或 `setMapStyle({ styleJson })`。
+- 个性化底图：`setMapStyle({ styleId })` 或 `setMapStyle({ styleJson })`，样式 ID 与配置 JSON 的规则见 [个性化地图](custom-map-style.md)。
 - 控件与面板配色：`setTheme('dark')`，见 [UI 版本与主题](ui-version-and-theme.md)。
 - 容器恢复显示或布局改变后尺寸不对：调用 `checkResize()`，见 [性能与排障](performance-and-troubleshooting.md)。
 - 页面卸载：先拆业务资源，再调用 `destroy()`。
@@ -74,7 +74,7 @@ function disposeMap() {
 | 交互 | 构造参数 / `setOptions(options)` | 新代码优先集中配置；旧的成对 `enable*` / `disable*` 方法仅用于兼容 |
 | 可视范围 | `restrictBounds(bounds)` | 限制地图可浏览范围，并可能抬高实际最小级别 |
 | 底图类型 | `setMapType(mapType)` / `getMapType()` | 使用公开 `BMAP_*_MAP` 常量 |
-| 样式 | `setMapStyle(config)` | `styleId` 与 `styleJson` 二选一为常见用法 |
+| 样式 | `setMapStyle(config)` | `styleId` 与 `styleJson` 二选一为常见用法，配置规则见 [个性化地图](custom-map-style.md) |
 | 底图显示项 | `setDisplayOptions(options)` | 控制 POI、覆盖物、图层、建筑、道路、室内与天空等显示项 |
 | 尺寸重算 | `checkResize()` | 隐藏容器恢复显示或自动适配关闭后手动同步尺寸 |
 | 释放 | `destroy()` | 最后调用 |
