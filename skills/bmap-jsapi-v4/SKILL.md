@@ -1,6 +1,6 @@
 ---
 name: bmap-jsapi-v4
-description: 用于开发、审查或排查使用百度地图 JavaScript API 4.0（v=4.0 加载器、全局 BMap 命名空间）的浏览器应用，覆盖地图初始化、覆盖物、事件与生命周期、控件、可视化图层、检索与地理编码、路线规划、定位、全景、视图动画和 TypeScript 类型；并包含两项专门能力：一是用内置的 BMapVisual 工具包快速生成地图可视化页面和数据大屏（发光点、光柱、涟漪、流光线、飞线、热力、3D 柱、分级设色、点聚合、电子围栏、立体体块、风场、发光轨迹与轨迹回放、镜头漫游、指标卡 / 排行榜 / 折线等面板）；二是个性化地图（底图样式），按新版个性化地图平台的配置规则生成样式配置 JSON，或使用样式 ID。当用户提到 JSAPI 4.0、BMap、百度地图 Web 开发、地图页面开发或排查地图报错，想做“地图大屏”“数据可视化地图”“地图特效”“一张图”“驾驶舱”“城市运行 / 物流 / 门店 / 园区 / 交通 / 气象 / 能源可视化”“运动轨迹 / 跑步骑行记录 / 车辆回放 / 车流”，或要自定义底图配色、深色底图、隐藏兴趣点、个性化地图、setMapStyle、样式 ID 时使用。
+description: 用于开发、审查或排查使用百度地图 JavaScript API 4.0（v=4.0 加载器、全局 BMap 命名空间）的浏览器应用，覆盖地图初始化、覆盖物、事件与生命周期、控件、可视化图层、检索与地理编码、路线规划、定位、全景、视图动画和 TypeScript 类型；并包含两项专门能力：一是用内置的 BMapVisual 工具包快速生成地图可视化页面和数据大屏（发光点、光柱、涟漪、流光线、飞线、热力、3D 柱、分级设色、点聚合、电子围栏、立体体块、风场、发光轨迹与轨迹回放、镜头漫游、指标卡 / 排行榜 / 折线等面板）；二是个性化地图（底图样式），按新版个性化地图平台的配置规则生成样式配置 JSON，或使用样式 ID。当用户提到 JSAPI 4.0、BMap、百度地图 Web 开发、地图页面开发或排查地图报错，想做“地图大屏”“数据可视化地图”“地图特效”“一张图”“驾驶舱”“城市运行 / 物流 / 门店 / 园区 / 交通 / 气象 / 能源可视化”“运动轨迹 / 跑步骑行记录 / 车辆回放 / 车流”，或要只显示某个行政区、隐藏区外地图和标注、使用 MapMask、自定义底图配色、深色底图、隐藏兴趣点、个性化地图、setMapStyle、样式 ID 时使用。
 ---
 
 # 百度地图 JavaScript API 4.0
@@ -66,7 +66,7 @@ description: 用于开发、审查或排查使用百度地图 JavaScript API 4.0
 | PointIcon、PointShape、Line、Fill 批量图层 | [visualization-layers.md](references/visualization-layers.md) |
 | Heatmap、PointLayer、ClusterLayer、TrackLine、Icons 等扩展 API | [runtime-extended-apis.md](references/runtime-extended-apis.md) |
 | Tile、XYZ、Raster、WMS、WMTS、Traffic、全景覆盖层 | [tile-and-service-layers.md](references/tile-and-service-layers.md) |
-| 行政区边界与 DistrictLayer | [administrative-district.md](references/administrative-district.md) |
+| 行政区边界与填色（Boundary、DistrictLayer）、只显示某个区县、隐藏区外底图和标注（MapMask） | [administrative-district.md](references/administrative-district.md) |
 
 ### 可视化页面与大屏
 

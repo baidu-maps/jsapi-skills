@@ -10,7 +10,7 @@ This repository provides AI assistant **Skills** for [Baidu Map JSAPI](https://l
 | Skill | Description |
 |-------|-------------|
 | **bmap-jsapi-gl** | Baidu Map JSAPI WebGL (BMapGL/BMap): map initialization, overlays (markers, polylines, polygons), events, layers, routing, geocoding, etc. For 2D and 2.5D map development. |
-| **bmap-jsapi-v4** | Baidu Map JavaScript API 4.0 (BMap): map initialization, overlays, layers, search and routing services, geolocation, panorama, view animation, TypeScript integration, and lifecycle management. Includes BMapVisual for heatmaps, track playback and map dashboards, plus guides for custom basemap styles. |
+| **bmap-jsapi-v4** | Baidu Map JavaScript API 4.0 (BMap): map initialization, overlays, layers, administrative boundary masking, search and routing services, geolocation, panorama, view animation, TypeScript integration, and lifecycle management. Includes BMapVisual for heatmaps, track playback and map dashboards, plus guides for custom basemap styles. |
 | **bmap-jsapi-three** | Baidu Map JSAPI Three (MapVThree): A Web-based 2D/3D integrated map visualization library built on three.js. Supports multi-source base map loading, 3D model loading, geo data visualization, natural environment rendering, measurement and editing, etc. For building professional 2D/3D integrated maps, WebGIS, digital twin and similar applications. |
 | **jsapi-ui-kit** | Lightweight Baidu Map UI component library (@baidumap/jsapi-ui-kit). Provides PlaceSearch (keyword/nearby/bounds search) and PlaceDetail (POI details display) components for quick integration of standardized map UI. |
 

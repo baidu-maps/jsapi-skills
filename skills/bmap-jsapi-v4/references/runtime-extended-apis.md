@@ -185,7 +185,7 @@ function removeTrackLine() {
 
 ## 其他扩展名称
 
-JSAPI 4.0 还提供 `Marker3D`、`CanvasLayer`、`MapMask`、`PointCollection`、`Hotspot`、`XYZLayer`、`PixelLayer`、`ThreeLayer`、`VectorTileLayer`、`BaiduLayer`、`PanoramaCoverageLayer` 等名称。它们的接口形态差异较大，不能根据类名推测构造参数、事件或卸载方式。
+JSAPI 4.0 还提供 `Marker3D`、`CanvasLayer`、`PointCollection`、`Hotspot`、`XYZLayer`、`PixelLayer`、`ThreeLayer`、`VectorTileLayer`、`BaiduLayer`、`PanoramaCoverageLayer` 等名称。它们的接口形态差异较大，不能根据类名推测构造参数、事件或卸载方式。
 
 对于已有更清晰 4.0 专页的常见需求，优先选择：
 
@@ -193,6 +193,7 @@ JSAPI 4.0 还提供 `Marker3D`、`CanvasLayer`、`MapMask`、`PointCollection`�
 - 第三方栅格瓦片：`RasterTileLayer`、`WMSLayer`、`WMTSLayer`。
 - DOM 内容：`DOMLayer` 或 `CustomOverlay`。
 - 立体区域：`Prism`。
+- 只显示指定区域的底图、楼块和标注，见 [MapMask 区域掩膜](administrative-district.md)。
 
 这里的“优先”仅表示接口更适合常见业务场景。
 
